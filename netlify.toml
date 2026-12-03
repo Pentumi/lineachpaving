@@ -1,10 +1,7 @@
 [build]
   publish = "."
 
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
+# No SPA catch-all: unknown URLs must return a real 404 (404.html), not the homepage with 200.
 
 [build.processing.html]
   pretty_urls = true
